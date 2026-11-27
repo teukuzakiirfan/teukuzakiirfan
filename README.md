@@ -16,9 +16,4 @@ Saya suka membuat aplikasi web yang cepat, aman, dan nyaman dipakai, serta terus
 </p>
 
 ## 🌏GitHub Stats
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/snakezia/snakezia/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/snakezia/snakezia/output/github-contribution-grid-snake.svg">
-  <img alt="snake contribution graph" src="https://raw.githubusercontent.com/snakezia/snakezia/output/github-contribution-grid-snake.svg">
-</picture>
+<picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/teukuzakiirfan/teukuzakiirfan/output/galaga-contribution-graph-dark.svg"> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/teukuzakiirfan/teukuzakiirfan/output/galaga-contribution-graph.svg"> <img alt="galaga contribution graph" src="https://raw.githubusercontent.com/teukuzakiirfan/teukuzakiirfan/output/galaga-contribution-graph.svg"> </picture>
