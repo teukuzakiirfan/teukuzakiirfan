@@ -1,8 +1,5 @@
 # Hello World I'm Teuku Zaki Irfan 🤖
 
-![Banner](https://drive.google.com/uc?export=view&id=1RaR_-8KADg3Pp-UuT3deZFyD5mP65523)
-
-
 Mahasiswa S1 Teknik Informatika di Universitas Jabal Ghafur Sigli yang tertarik banget dengan dunia web development. Target saya menjadi full-stack web developer yang menguasai front-end sekaligus back-end, plus punya minat di desain UI/UX.
 
 Saya suka membuat aplikasi web yang cepat, aman, dan nyaman dipakai, serta terus mengulik teknologi baru supaya solusi digital yang saya buat makin berkualitas. 👨🏻‍💻
