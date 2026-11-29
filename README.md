@@ -1,11 +1,12 @@
 # Hello World I'm Teuku Zaki Irfan 🤖
 
-Mahasiswa S1 Teknik Informatika di Universitas Jabal Ghafur Sigli yang tertarik banget dengan dunia web development. Target saya menjadi full-stack web developer yang menguasai front-end sekaligus back-end, plus punya minat di desain UI/UX.
+Saya merupakan mahasiswa S1 Teknik Informatika di Universitas Jabal Ghafur Sigli yang memiliki ketertarikan besar pada bidang teknologi informasi, khususnya Web Development dan UI/UX Design.
 
-Saya suka membuat aplikasi web yang cepat, aman, dan nyaman dipakai, serta terus mengulik teknologi baru supaya solusi digital yang saya buat makin berkualitas. 👨🏻‍💻
+Saya berfokus mengembangkan kemampuan sebagai Full-Stack Web Developer dengan mempelajari dan mengimplementasikan teknologi Front-End maupun Back-End. Saya memiliki ketertarikan dalam membangun aplikasi web yang responsif, fungsional, aman, serta memiliki pengalaman pengguna (User Experience) yang optimal.
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6282223342671)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mhdirfani034@gmail.com)
+Selain itu, saya senang mengeksplorasi teknologi baru, mengembangkan proyek berbasis web, dan meningkatkan kemampuan problem-solving untuk menciptakan solusi digital yang inovatif dan bermanfaat.
+
+Saya percaya bahwa proses belajar, konsistensi, dan eksplorasi merupakan bagian penting dalam berkembang sebagai seorang developer.
 
 ## 🌐Skills
 
