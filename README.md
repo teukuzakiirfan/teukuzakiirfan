@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="./github-profile.gif" width="400">
+</p>
 # Hello World I'm Teuku Zaki Irfan 🤖
 
 Saya merupakan mahasiswa S1 Teknik Informatika di Universitas Jabal Ghafur Sigli yang memiliki ketertarikan besar pada bidang teknologi informasi, khususnya Web Development dan UI/UX Design.
