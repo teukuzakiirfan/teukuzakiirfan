@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./github-profile.gif" width="400">
+  <img src="./github-profile-animation.gif" width="100%">
 </p>
 # Hello World I'm Teuku Zaki Irfan 🤖
 
