@@ -6,8 +6,6 @@ Saya merupakan mahasiswa S1 Teknik Informatika di Universitas Jabal Ghafur Sigli
 <p align="center">
   <img src="https://skillicons.dev/icons?i=vscode,html,css,js,php,laravel,py,ts,github,sqlite,mysql,netlify,figma,gmail" />
   <br/><br/>
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Diagrams.net_Logo.svg" width="48" height="48" alt="Draw.io"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecolab/googlecolab-original.svg" width="48" height="48" alt="Google Colab"/>
 </p>
 
 ## 🌏GitHub Stats
