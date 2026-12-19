@@ -8,12 +8,10 @@ Selain itu, saya senang mengeksplorasi teknologi baru, mengembangkan proyek berb
 ## 🌐Skills
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,html,css,laravel,py,php,cpp,figma,mysql,sqlite,github,vscode,netlify" />
-  </a>
-  <br/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecolab/googlecolab-original.svg" width="48" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/drawio/drawio-original.svg" width="48" />
+  <img src="https://skillicons.dev/icons?i=vscode,html,css,js,php,laravel,py,ts,github,sqlite,mysql,netlify,figma" />
+  <br/><br/>
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/diagramsdotnet.svg" width="48" height="48" alt="Draw.io"/>
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/googlecolab.svg" width="48" height="48" alt="Google Colab"/>
 </p>
 
 ## 🌏GitHub Stats
