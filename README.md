@@ -9,8 +9,11 @@ Selain itu, saya senang mengeksplorasi teknologi baru, mengembangkan proyek berb
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,html,css,laravel,flutter,py,php,react,java,cpp,figma" />
+    <img src="https://skillicons.dev/icons?i=js,ts,html,css,laravel,py,php,cpp,figma,mysql,sqlite,github,vscode,netlify" />
   </a>
+  <br/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecolab/googlecolab-original.svg" width="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/drawio/drawio-original.svg" width="48" />
 </p>
 
 ## 🌏GitHub Stats
